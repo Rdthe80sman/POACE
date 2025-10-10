@@ -10,3 +10,5 @@ At the moment its only  a version of the Pong Consoles Simulation project that a
 3). Supporting more chips and consoles.
 
 4). A "Pong Console Builder" allowing you to make custom machines and load and save them for later play or sharing.
+
+Unfortunatly, due to my inexperience with Python, this is still a little rough around the edges and I don't even know how to properly compile the code into the proper .exe file that could be run, but Im putting all of my modifications into the the github repository for everyone to compile and make their own modifacations and improvements.
