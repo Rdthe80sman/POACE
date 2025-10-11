@@ -1,5 +1,5 @@
 # POACE
-POACE (Pong On A Chip Emulator, Pronounced PO-ACE) Is an emulator for Pong On A Chip based systems based on the Pong Consoles Simulation project by ThomasVisvader. 
+POACE (Pong On A Chip Emulator, Pronounced PO-ACE) Is an emulator for Pong On A Chip based systems based on the Pong Consoles Simulation project by ThomasVisvader. ( https://github.com/ThomasVisvader/Pong/releases/tag/v1.0 )
 
 At the moment its only  a version of the Pong Consoles Simulation project that adds a GUI interface for loading consoles and adds joystick support for adding a Icode adapter to play these systems using real Atari Paddle Controllers (Thus making them properly 2 player for a more authentic experience). But I do intend to grow on this to add a few more custmization options such as:
 
@@ -12,3 +12,4 @@ At the moment its only  a version of the Pong Consoles Simulation project that a
 4). A "Pong Console Builder" allowing you to make custom machines and load and save them for later play or sharing.
 
 Unfortunatly, due to my inexperience with Python, this is still a little rough around the edges and I don't even know how to properly compile the code into the proper .exe file that could be run, but Im putting all of my modifications into the the github repository for everyone to compile and make their own modifacations and improvements.
+
